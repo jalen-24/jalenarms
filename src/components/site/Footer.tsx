@@ -6,7 +6,7 @@ const Footer = () => (
     <div className="max-w-5xl mx-auto px-5 md:px-8 py-10 flex flex-col md:flex-row md:items-end justify-between gap-8">
       <div>
         <p className="mono text-xs text-[color:var(--accent)] mb-2">
-          ja<span className="text-[color:var(--text-mute)]">::</span>dev
+          Jalen<span className="text-[color:var(--text-mute)]">.</span>Arms
         </p>
         <p className="text-sm text-[color:var(--text-dim)]">{profile.name}</p>
         <p className="mono text-[11px] text-[color:var(--text-mute)] mt-1">

@@ -37,7 +37,7 @@ const Nav = () => {
       <header className="fixed top-0 inset-x-0 z-50 border-b border-[color:var(--line)] bg-[color:var(--bg)]/85 backdrop-blur-md">
         <nav className="max-w-5xl mx-auto px-5 md:px-8 h-14 flex items-center justify-between">
           <button onClick={() => go("About")} className="mono text-xs tracking-widest text-[color:var(--accent)]">
-            ja<span className="text-[color:var(--text-mute)]">::</span>dev
+            Jalen<span className="text-[color:var(--text-mute)]">.</span>Arms
           </button>
 
           <div className="hidden md:flex items-center gap-1">
