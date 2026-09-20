@@ -5,6 +5,18 @@ import { Band, NodeLabel, Chip } from "@/components/site/primitives"
 
 const COLLAPSED = 4
 
+/** Renders **bold** markers as inline emphasis on the 1-2 key terms in a bullet. */
+const renderBullet = (text: string) =>
+  text.split(/\*\*(.+?)\*\*/g).map((part, i) =>
+    i % 2 === 1 ? (
+      <span key={i} className="text-[color:var(--text)] font-medium">
+        {part}
+      </span>
+    ) : (
+      part
+    )
+  )
+
 const RoleNode = ({ role, index }: { role: Role; index: number }) => {
   const ref = useRef(null)
   const inView = useInView(ref, { once: true, margin: "-60px" })
@@ -55,16 +67,12 @@ const RoleNode = ({ role, index }: { role: Role; index: number }) => {
         <div className="h-px w-full bg-[color:var(--line)] my-5" />
 
         <ul className="flex flex-col gap-3.5">
-          {shown.map((b) => (
-            <li key={b.key} className="flex gap-3 text-sm leading-relaxed">
+          {shown.map((b, i) => (
+            <li key={i} className="flex gap-3 text-sm leading-relaxed">
               <span className="mono text-[color:var(--accent-dim)] select-none mt-0.5 shrink-0">
                 &rsaquo;
               </span>
-              <span className="text-[color:var(--text-dim)]">
-                <span className="text-[color:var(--text)] font-medium">{b.key}</span>
-                <span className="text-[color:var(--text-mute)]"> — </span>
-                {b.text}
-              </span>
+              <span className="text-[color:var(--text-dim)]">{renderBullet(b.text)}</span>
             </li>
           ))}
         </ul>
