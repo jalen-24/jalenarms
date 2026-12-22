@@ -60,7 +60,7 @@ export const roles: Role[] = [
   {
     id: "carvana",
     company: "Carvana",
-    role: "Software Engineer",
+    role: "Engineer II",
     dates: "2025 — Current",
     current: true,
     summary:

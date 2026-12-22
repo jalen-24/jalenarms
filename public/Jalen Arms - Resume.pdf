@@ -1,99 +1,338 @@
-%PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
+%PDF-1.3
+%âãÏÓ
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R /F3 4 0 R
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
 >>
 endobj
 2 0 obj
 <<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+/Count 2
+/Kids [ 3 0 R 9 0 R ]
+/Type /Pages
 >>
 endobj
 3 0 obj
 <<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+/Contents 4 0 R
+/MediaBox [ 0 0 612 792 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
 >>
 endobj
 4 0 obj
 <<
-/BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+/Length 7126
 >>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 52.8 720.4 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 4 Tm /F2 22 Tf 26 TL 181.7 0 Td (JALEN ARMS) Tj T* -181.7 0 Td ET
+Q
+Q
+q
+1 0 0 1 52.8 702.4 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 3 Tm /F1 11 Tf 14 TL 217.131 0 Td (.NET Engineer) Tj T* -217.131 0 Td ET
+Q
+Q
+q
+1 0 0 1 52.8 687.4 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 2.5 Tm /F1 9.5 Tf 12 TL 107.0568 0 Td (jalenarms@outlook.com | \(614\) 596-8904 | linkedin.com/in/jalen-arms) Tj T* -107.0568 0 Td ET
+Q
+Q
+q
+1 0 0 1 52.8 676.65 cm
+q
+.75 w
+1 J
+.8 .8 .8 RG
+n 0 0 m 506.4 0 l S
+Q
+Q
+q
+1 0 0 1 52.8 603.65 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 55.5 Tm /F1 9.5 Tf 13 TL (.NET software engineer building and operating backend services in production. Currently work across distributed) Tj T* (microservices, Azure Service Bus messaging, and Elasticsearch-backed search for Carvana's digital wholesale auction) Tj T* (platform, coordinating across an Agile organization of 8-9 engineering teams. Previously built a shelter management) Tj T* (platform from the ground up on a .NET Web API and SQL Server backend, replacing spreadsheet workflows for a) Tj T* (healthcare nonprofit.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 579.65 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (SKILLS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 560.65 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13 TL /F2 9.5 Tf 0 0 0 rg (Languages) Tj /F1 9.5 Tf ( ) Tj ( ) Tj (C#, TypeScript / JavaScript, Python, SQL, Swift) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 531.65 cm
+q
+BT 1 0 0 1 0 16.5 Tm 13 TL /F2 9.5 Tf 0 0 0 rg (Backend & Data) Tj /F1 9.5 Tf ( ) Tj ( ) Tj (ASP.NET Core, Azure Service Bus, event-driven architecture, GraphQL \(Hot Chocolate, Fusion\),) Tj T* (Elasticsearch, SQL and NoSQL \(SQL Server, Cosmos DB, Marten\), REST APIs, ETL) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 515.65 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13 TL /F2 9.5 Tf 0 0 0 rg (Frontend) Tj /F1 9.5 Tf ( ) Tj ( ) Tj (Blazor WASM, JavaScript / TypeScript, HTML, CSS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 486.65 cm
+q
+BT 1 0 0 1 0 16.5 Tm 13 TL /F2 9.5 Tf 0 0 0 rg (Platform & Tooling) Tj /F1 9.5 Tf ( ) Tj ( ) Tj (Azure \(App Service, Container Apps, Functions, Blob Storage\), Azure DevOps, CI/CD, Application) Tj T* (Insights, Splunk, Datadog, Git, Windows IIS, Xcode) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 470.65 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13 TL /F2 9.5 Tf 0 0 0 rg (Practices) Tj /F1 9.5 Tf ( ) Tj ( ) Tj (Agile / Scrum, sprint planning, cross-team collaboration, production support & on-call) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 448.65 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (EXPERIENCE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 422.65 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 2.5 Tm /F2 11.5 Tf 14 TL (Carvana) Tj T* ET
+Q
+Q
+q
+1 0 0 1 331.2 0 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 2.5 Tm /F1 9.5 Tf 12 TL 61.916 0 Td (December 2025 \226 Present) Tj T* -61.916 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 52.8 410.65 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 2.5 Tm /F3 9.5 Tf 12 TL (Engineer II) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 385.65 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 14.3 Tm /F3 8.7 Tf 11.5 TL (ADESA Clear, Carvana's digital wholesale auction \227 serving first-party Carvana wholesale inventory and third-party sellers) Tj T* (including BMW, Tesla, Chase, and Credit Union Leasing of America.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 355.45 cm
+q
+BT 1 0 0 1 12 15.9 Tm 12.6 TL /F1 9.3 Tf 0 0 0 rg (\177) Tj ( ) Tj ( ) Tj (Develop and maintain ) Tj /F2 9.3 Tf (.NET microservices) Tj /F1 9.3 Tf ( deployed on Azure that automate daily listing creation for auction) Tj T* (inventory, keeping each service independently deployable.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 326.25 cm
+q
+BT 1 0 0 1 12 15.9 Tm 12.6 TL /F1 9.3 Tf 0 0 0 rg (\177) Tj ( ) Tj ( ) Tj (Decouple producers and consumers across distributed .NET services by routing asynchronous communication) Tj T* (through ) Tj /F2 9.3 Tf (Azure Service Bus) Tj /F1 9.3 Tf ( topics and subscriptions, letting each service ship and scale independently.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 297.05 cm
+q
+BT 1 0 0 1 12 15.9 Tm 12.6 TL /F1 9.3 Tf 0 0 0 rg (\177) Tj ( ) Tj ( ) Tj (Architect ) Tj /F2 9.3 Tf (event-driven) Tj /F1 9.3 Tf ( state machine workflows that orchestrate inventory lifecycle transitions and listing creation,) Tj T* (publishing domain events that downstream teams' services consume.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 267.85 cm
+q
+BT 1 0 0 1 12 15.9 Tm 12.6 TL /F1 9.3 Tf 0 0 0 rg (\177) Tj ( ) Tj ( ) Tj (Own the Search API and ) Tj /F2 9.3 Tf (Elasticsearch) Tj /F1 9.3 Tf ( ingestion pipelines behind vehicle discovery, tuning index mappings so) Tj T* (listings stay searchable for web and mobile clients as inventory turns over daily.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 238.65 cm
+q
+BT 1 0 0 1 12 15.9 Tm 12.6 TL /F1 9.3 Tf 0 0 0 rg (\177) Tj ( ) Tj ( ) Tj (Compose ) Tj /F2 9.3 Tf (Hot Chocolate) Tj /F1 9.3 Tf ( subgraphs through a Fusion gateway, giving client teams one typed ) Tj /F2 9.3 Tf (GraphQL) Tj /F1 9.3 Tf ( endpoint) Tj T* (instead of separate calls to each backing service.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 209.45 cm
+q
+BT 1 0 0 1 12 15.9 Tm 12.6 TL /F1 9.3 Tf 0 0 0 rg (\177) Tj ( ) Tj ( ) Tj (Diagnose and resolve customer-impacting incidents across distributed services using ) Tj /F2 9.3 Tf (Application Insights) Tj /F1 9.3 Tf (, Splunk,) Tj T* (and Datadog during on-call rotations, reducing repeat failures.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 180.25 cm
+q
+BT 1 0 0 1 12 15.9 Tm 12.6 TL /F1 9.3 Tf 0 0 0 rg (\177) Tj ( ) Tj ( ) Tj (Align on API contracts and shared service changes across 8-9 engineering teams through daily standups and ) Tj /F2 9.3 Tf (sprint) Tj T* (planning) Tj /F1 9.3 Tf ( as part of a Scrum team, ahead of each release.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 156.25 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 2.5 Tm /F2 11.5 Tf 14 TL (Community Bridges, Inc.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 331.2 0 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 2.5 Tm /F1 9.5 Tf 12 TL 44.493 0 Td (March 2023 \226 December 2025) Tj T* -44.493 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 52.8 144.25 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 2.5 Tm /F3 9.5 Tf 12 TL (Software Engineer / Data Engineer) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 104.45 cm
+q
+BT 1 0 0 1 12 28.5 Tm 12.6 TL /F1 9.3 Tf 0 0 0 rg (\177) Tj ( ) Tj ( ) Tj (Build a Clean Architecture ) Tj /F2 9.3 Tf (ASP.NET Core) Tj /F1 9.3 Tf ( Web API and ) Tj /F2 9.3 Tf (Blazor WASM) Tj /F1 9.3 Tf ( client from the ground up, deployed to a) Tj T* (remote Windows IIS server, replacing the Excel workbooks shelters used to manage clientele and becoming the system) Tj T* (of record for HUD-mandated HMIS documentation.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 62.65 cm
+q
+BT 1 0 0 1 12 28.5 Tm 12.6 TL /F1 9.3 Tf 0 0 0 rg (\177) Tj ( ) Tj ( ) Tj (Query and aggregate live client and bedstay data from ) Tj /F2 9.3 Tf (SQL Server) Tj /F1 9.3 Tf ( into the bedboard, a real-time Blazor WASM) Tj T* (dashboard giving staff a bird's-eye view of full client inventory with drill-in to any active bedstay or profile, replacing) Tj T* (manual spreadsheet roster reconciliation.) Tj T* ET
+Q
+Q
+ 
+
+endstream
 endobj
 5 0 obj
 <<
-/Contents 10 0 R /MediaBox [ 0 0 612 792 ] /Parent 9 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
+/F1 6 0 R
+/F2 7 0 R
+/F3 8 0 R
 >>
 endobj
 6 0 obj
 <<
-/Contents 11 0 R /MediaBox [ 0 0 612 792 ] /Parent 9 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 7 0 obj
 <<
-/PageMode /UseNone /Pages 9 0 R /Type /Catalog
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 8 0 obj
 <<
-/Author (\(anonymous\)) /CreationDate (D:20260920144358-07'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20260920144358-07'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (Jalen Arms - Resume) /Trapped /False
+/BaseFont /Helvetica-Oblique
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 9 0 obj
 <<
-/Count 2 /Kids [ 5 0 R 6 0 R ] /Type /Pages
+/Contents 10 0 R
+/MediaBox [ 0 0 612 792 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
 >>
 endobj
 10 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2906
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 1990
 >>
 stream
-Gau`UgN)%.&q0LUFOaDdS1R;JFnaY5Z8-FNc8^r`1(Shb84^Ub,e*h&O&GlFHN6kVA]gcQCZCWs#p@SSh0o,V&l9N3JbpH76s"H@GS<p#U%sk'?E6Tf>FNj`rc8hh1]*`oLk_HYL;F)N[t8dB3=+jE;m"?L=AZ/]PnL1SToN?h1U&A7US'K_i&mb*GN7HBHQ%CHS%Y]pT/?Qq2(QSKi<+P#gX5GRG')O^HN&;08(ZLH1C!i;erEKZC^&XfYb^r@3i?]'&h3"D2!/2kEH;>ZiRaOIC%ZZS?.sc\*VMaq4`%P'K2H(*T.K+R;i1L?bY9YM@k3cMrKeSN#=7h;2>&U-c-^+7LTb0L54V7?G/f5,0ANU&qsGNWK>h1WbAbfHoS^Tqqt,R#G@qc^Im<pYQFc;ep"KS=\kOp(N\8iLQ4(+V^iKq\rAk3i$\J,+Q:phf'IR4sKGM+SEP`Hq1a8?-`Jjc&@,W?N2k$e,#e;:E;PmuhLIT@l7?^t*Ssjms:Js=g$^K51,,'u/Mqmf8#LI`?lr^MdK>sO)Cd7N`kpk;LE31"Z=Z)]Ye!Oho6Hto*f1fn528am;V,T9[C;WsCb3l\NL;ielQ8.!1%5Dd-\T\fFK6NI_Ki0B?diY`sQDHEE$+qV8MP];gZgX&^d\qFo!bCI5c4\s-Hc7p1jr0#`W#9'?f/trV0nDbDScFo,hR$5f0=0fJ;DQ8no8Km_,Nk.aHpQfi)gCl+LKb"BonnO>6&K0Ccl/T6`E@j'\T*uiA,2o@,-9R@bunl6Tlk<(;tt,W9PZS54?!)SbC+2U+ocY.r):l;o@^lsDJs/8FrRg3h%#eD@I%FR/mSVK0$<GVQDLW%+T'Zh`:l:&Dg%2`58lB9Apb@DOVta'GAP1pLBcRQc!$tR$T3ArM5<4@D`9XnD_O.bn5YT;^X+hom"EpLftE<!M,aCDOu.u5&7!IN#s?<VK.oDE\Xi]"@bD[)o5O\0)Oda=-kUeCG`uo2oY]ua)'B1+j^<%ipKl/#qtgY8^_32/:"NGU\mrm%]+07ZcK7#k@F0+FHNLgPs/j"aUL]6&UD';+`U#D?s3l49f;Q1s52QT1KAOoBi9\SP6tl9`K5Yr+r@Z]OTt-Dd)QQg)Fq/s\+(s9Pbnfj!0T_;=I''OJ;FbBpk>a&L1c&#Q!N[C@qq$5eS"2OL\X6V\ls$_#f`;33UfskN#*WY%S>VDW(Q=IZg&<H$c6n`DQ:Gh1Ae"S]PS$-2ddW_>pg,Zp-Tmg4Ss(f5rl`.5i'!2@!Y)$+.h[lTS!K8Sl>b#`;RnSB.Kt]OSn1e;3(0XgON$aHA+`;UL]s]+geU/k9]&XC0CRPg?DhkOO?52IhFj1;\`eb/='/Q3,&:[3#/$3i&Ui'F/pOQuDYK^uCCmj*K0c3FY'J*P"_,-nme#b;"7_8[W[j@@=e/o'p>Mt)JpfJ)[?]Q8/'hiiD=h)9*Y4\,W;kCpUC6;R2BP5FgWc:!Yl4?C3ZHNn"uS?R7-%J:L0gK<*@uomVO<"6\%@tWYDC\/&#m!tmEJh5W0jW2*-5-&flN:1EUNJWe_MSe;QaL6F4O$+0@(sPK%SH=WAWY#1Mu;A1Q<&]V3%6E)dV[V?Ca:<!>LGb7j(>2:E_WR\q_!j&.F=!>Z!UKKKPQg1GAi`=rO5hAidP8]E19YUD5-H;^d7SP$9>0SBd>"=YhJ>grKUUPp.Ots'k1sHgVH.bk],tY\2t%"MI*^S7d"/B+V>ek&:Yc6]psqg2G1N0g>hMB@,rA$j]4gB8@9uU50,2Ar-#A-gjo-id1i5FpO!X6/['?Xg`#S7M1DZ`Y(k+Vp>a7_/R+lf=b/45'84jR6e_MqfKR!Y0Qo*)09;&5jPiITqOiG$l.PnJDIcCh;&SHHb@gGp#B+r?N&s=fH<k,3\XO0%<+T_YptNQm$)q<a(!0.D2<gS"DY^qjktA)`I"#?jU2L"m9h2V6@&B0liY(c@N/O%?"`eE*s4sAS3h?PClNm+WkU]nY0WR4AoZF'eK@$e_0(]VC7o7H3YNBdR'X'B!CfHr4=lXdJl"c[,IL6`<J_*`^YkL'k.*sR?"-s0XKCs"73cTsgi:=Ig-8)2Ea_C4(^gR)dhN*SjMPDL43p*g_!R/B.CAOIG9W4Z]NIbrT]\9IZ2%j?q\'o153#enQd?'m4>C6R'!?ube,,L6rutjEifEl<k]c<=+fR7H.Qt:,S>'`+ogs3=4I[3h%)NkG3Pm].Y.OB>Hj\X%j\I=4JuqoYXpkPj+W53+B<G*Q\8$mHZbkB!=XYI9+E]FlF"hea\^%8QmXTId5n1]:9dh0l-5A*77Cg#?.24YlhQVTU+UW769;+VQTSOlq'f<'hi#.L-5GOO(A$JX3"U>3]P)ScjML)O^_CNGHUnZ--*M,bSI`fJ![3'+Q7X:klF,TKfWg>uRCT5?(;VW`U)k,![3c6m4XE>,[/j:#*+OklWQT\`a<s8PiB#5@/W6$P9U6WFR]1Ko,:&^j27Bb>.?$;.gim&-#3fC00/.S,.ZG3?Po(W)OJ>o*3emG)j[@-]ArC50%]tce%;:0`?9<MOQqd5#LD*3n6Q&DI`'N2K;W^h1(.^Sh`jf53WAjQ@fMpfUOO+X\2pRI*g&l`2J]Pna*YH@L7VKSg#?QkK$:0L3aW-A!DQ6cEtro1AjJB+75(XU%@D@+!F%8"^EOdHKn.WY4ZmI/Y$/.jV[^i/[L7jQ"-h?,iO4@+ILc3op6]0,p5k=)/d<\).+Q%d`Bljd0g0QM1ZZLR*sYBar6(O/Ut!BLSuelbP@,1%*5@<'bP"JYj_ZRp&,dq^mb=7*9mdW44Hc0-\6jBG@u_4N:M/TXmX_V2[5H4gE%X@+$e+\6H4Uc9\Nj+`o`_634W46Df!f`,"U967JgeXL[-^:h:j/k'c>`DO+lg&D&Fri]Z~>endstream
+Gau`S?!#c?&:N_CbW5R)l(00=Fr]Epj^ZCJ$70-X_M_l!&hUEN8oiAHYMU3X%L#e:m=A2V+<4OM7ebcM1CBdFT>:J$14]*4fKT`d#[oK@T\o.Sj8r((HXHJuc-/06*l:2[F@1A*`p&KZ&\Spth'8:toP\rhYOZ-mh2#.uq2^q2lRk.VGR'F^TEUCjhNq-:+<])-9[69USCDg320+O636V^u,P`<5T?A3?k1+hUB48JDlhIs6d!".Z\:nluTWup+9.rA@:otn]'r8\QaE3<^K#gkM^Dr5A-;gTTAk$E^Z,n*7b0UGZ=X]hN)ls7U5ip@CF^d7]6kld\=KSTe18B8Fr*]"e8NZKnKp?`f>rmJV'HpV8I#aj/bt>6;HJP^4,g\d'k6^X1UXt9LPWPBKfLQPR?Ak&0]a$(N\aW*=BOiOq8;_nEo"grL%UcNJ@]HY(_Y)"gbV@.q^a:3?bu,m[_!]7l8OX3,Qk^AL,mgM%mb9->IUk(%'L\84S_i@BgG"se<lTk-993,adR4rVfEP3MdWGtUFA60kg+^2CqYBLbnNa[K,,]Yo/g[[e/d_g\pXMj..(i$<E#Pj_1DLZS2j+<GjTKQ[$?rVApVZ%'G>3l2/?e)o_Bl2h!E`/&BX;=/LZ<02rNR](8^2t:%MM?Z<"/QOGbDm0[GC3+Z&()HhK6G*!T&g2Cr8DFiDXiT[*M4u_Drj=V=SHl\<!eJ_^aW$!?^&ke>%grI2g4@$@#9JRStIJ9k4W7THa9<@$:bkV'7>C_WZ$SJBotuiE;NRHOo/]A$[m4UHNf=EOR(fR7a:mWC.&\_,NC_DRY-t@\9E<TS+Hs:VS5M,7P`Us7YMUUjSDs#NJSr0W(@,dj>N:g8@7ankuF/iJ:9=K+3fL_2#/EM8EQ.pUCLA2XWM8::**R$!*Q`2WbprVPfLKO&'(+_W+kR-P.8L]k#CnXSE]qX'=gZT60uNXO=7]=/(3o\eT7*=m7O1I^2J-iMG)%Wl33<n@X@KN$e;u:IPDC"A8k0/%)XgnMlqFSJ-mZ:$ufCj@rt]]FXO@YD0YYENcOe4^XDj7RaIp2[sk]?>q_,i9>Hn`l%GQ)`)PoE=hX>>j?Uff"#ta6G)\U(e%^(lg5nr"&H\H],d(O59(k.kk:%RQtB#iBRSB'bbgUV@5$ub>o4(0.WKbj'%\:L*kerjnC)I4N<b4rQp2R+oJkFQ"`dn])T)mY.2ee(3H*n:HG3!>XP]XDRnL;kdr7DF5^pus)mc;8[4kQ#MLtNY8>,KFcJ7fcO[<n?-1o0DEb/;6$(#G$Ug(`O+j$cr7]s.='65#f($$D-I"uFS@K4TrRX,YTKmF,aG)9I;W*!Vqb<EnD=]DCgBq($WS6$/%C&%mJHjsWce9XmQ]G-'<D4X$A'DMF5dRgh`01.`!D@&Cm$+&Lb7OkAkqQaa,1D@k_BC-e[Dr@^`'S<e6,]+qmQUt1%*f<r"KJVmg\\3O"N<JVBH>$_<GAU8adc)#48BOb/?i)t(<s@a(&Ibk4qIBJAiPXHlA?g!tVE!V]KG:AECR2BQk$6MEo[Ee*n14HZm"@AhU"nX/>A@8Cl<arA8X)]=T<ZmpI.V0>3n?*r&k)<j[+'O=^;6YPp/Kp/1t4UD\=#nUS(atYIrg&)4'Ke8Nmf"D3k$`?UD>X2)eFZ92UZ2ZEO9\-F4gc_=YfPFIutK$rD?@hB:H&N^M5m>8R]cAR6Y8hg!q;@HdV.<C=J]?1@b*(:2b"t]iVG1n>YW%,(7I1r(UpIB1qbF2Edo89mQP4Z>Ym-#g:HL`MU/,]QSFk-AP4'c>A+]"SK^)!fOpWDc@Mo^5_W.m)/I5eN-ct65//b!2IHi`tCU_8Gd=grq,:FGW6RHI=0/(U3Q1F[a_+>`iAA4U5I[/cERUhDfa%6/6?uBg!IfiWQ9S,7U52Gm,<IE!*.?"$Q_LlZqa;E/NlS`j@iGh`#W1XZi9I4bCV_;%M$@8Qa)6]%I;E:-\_eOrrI?U'gr~>
+endstream
 endobj
 11 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 1990
+/Author (\050anonymous\051)
+/CreationDate (D\07220260920144358\05507\04700\047)
+/Creator (\050unspecified\051)
+/Keywords ()
+/ModDate (D\07220260920144358\05507\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (\050unspecified\051)
+/Title (Jalen Arms \055 Resume)
+/Trapped /False
 >>
-stream
-Gau`S?!#c?&:N_CbW5R)l(00=Fr]Epj^ZCJ$70-X_M_l!&hUEN8oiAHYMU3X%L#e:m=A2V+<4OM7ebcM1CBdFT>:J$14]*4fKT`d#[oK@T\o.Sj8r((HXHJuc-/06*l:2[F@1A*`p&KZ&\Spth'8:toP\rhYOZ-mh2#.uq2^q2lRk.VGR'F^TEUCjhNq-:+<])-9[69USCDg320+O636V^u,P`<5T?A3?k1+hUB48JDlhIs6d!".Z\:nluTWup+9.rA@:otn]'r8\QaE3<^K#gkM^Dr5A-;gTTAk$E^Z,n*7b0UGZ=X]hN)ls7U5ip@CF^d7]6kld\=KSTe18B8Fr*]"e8NZKnKp?`f>rmJV'HpV8I#aj/bt>6;HJP^4,g\d'k6^X1UXt9LPWPBKfLQPR?Ak&0]a$(N\aW*=BOiOq8;_nEo"grL%UcNJ@]HY(_Y)"gbV@.q^a:3?bu,m[_!]7l8OX3,Qk^AL,mgM%mb9->IUk(%'L\84S_i@BgG"se<lTk-993,adR4rVfEP3MdWGtUFA60kg+^2CqYBLbnNa[K,,]Yo/g[[e/d_g\pXMj..(i$<E#Pj_1DLZS2j+<GjTKQ[$?rVApVZ%'G>3l2/?e)o_Bl2h!E`/&BX;=/LZ<02rNR](8^2t:%MM?Z<"/QOGbDm0[GC3+Z&()HhK6G*!T&g2Cr8DFiDXiT[*M4u_Drj=V=SHl\<!eJ_^aW$!?^&ke>%grI2g4@$@#9JRStIJ9k4W7THa9<@$:bkV'7>C_WZ$SJBotuiE;NRHOo/]A$[m4UHNf=EOR(fR7a:mWC.&\_,NC_DRY-t@\9E<TS+Hs:VS5M,7P`Us7YMUUjSDs#NJSr0W(@,dj>N:g8@7ankuF/iJ:9=K+3fL_2#/EM8EQ.pUCLA2XWM8::**R$!*Q`2WbprVPfLKO&'(+_W+kR-P.8L]k#CnXSE]qX'=gZT60uNXO=7]=/(3o\eT7*=m7O1I^2J-iMG)%Wl33<n@X@KN$e;u:IPDC"A8k0/%)XgnMlqFSJ-mZ:$ufCj@rt]]FXO@YD0YYENcOe4^XDj7RaIp2[sk]?>q_,i9>Hn`l%GQ)`)PoE=hX>>j?Uff"#ta6G)\U(e%^(lg5nr"&H\H],d(O59(k.kk:%RQtB#iBRSB'bbgUV@5$ub>o4(0.WKbj'%\:L*kerjnC)I4N<b4rQp2R+oJkFQ"`dn])T)mY.2ee(3H*n:HG3!>XP]XDRnL;kdr7DF5^pus)mc;8[4kQ#MLtNY8>,KFcJ7fcO[<n?-1o0DEb/;6$(#G$Ug(`O+j$cr7]s.='65#f($$D-I"uFS@K4TrRX,YTKmF,aG)9I;W*!Vqb<EnD=]DCgBq($WS6$/%C&%mJHjsWce9XmQ]G-'<D4X$A'DMF5dRgh`01.`!D@&Cm$+&Lb7OkAkqQaa,1D@k_BC-e[Dr@^`'S<e6,]+qmQUt1%*f<r"KJVmg\\3O"N<JVBH>$_<GAU8adc)#48BOb/?i)t(<s@a(&Ibk4qIBJAiPXHlA?g!tVE!V]KG:AECR2BQk$6MEo[Ee*n14HZm"@AhU"nX/>A@8Cl<arA8X)]=T<ZmpI.V0>3n?*r&k)<j[+'O=^;6YPp/Kp/1t4UD\=#nUS(atYIrg&)4'Ke8Nmf"D3k$`?UD>X2)eFZ92UZ2ZEO9\-F4gc_=YfPFIutK$rD?@hB:H&N^M5m>8R]cAR6Y8hg!q;@HdV.<C=J]?1@b*(:2b"t]iVG1n>YW%,(7I1r(UpIB1qbF2Edo89mQP4Z>Ym-#g:HL`MU/,]QSFk-AP4'c>A+]"SK^)!fOpWDc@Mo^5_W.m)/I5eN-ct65//b!2IHi`tCU_8Gd=grq,:FGW6RHI=0/(U3Q1F[a_+>`iAA4U5I[/cERUhDfa%6/6?uBg!IfiWQ9S,7U52Gm,<IE!*.?"$Q_LlZqa;E/NlS`j@iGh`#W1XZi9I4bCV_;%M$@8Qa)6]%I;E:-\_eOrrI?U'gr~>endstream
 endobj
 xref
 0 12
 0000000000 65535 f 
-0000000061 00000 n 
-0000000112 00000 n 
-0000000219 00000 n 
-0000000331 00000 n 
-0000000446 00000 n 
-0000000640 00000 n 
-0000000834 00000 n 
-0000000902 00000 n 
-0000001188 00000 n 
-0000001253 00000 n 
-0000004251 00000 n 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000148 00000 n 
+0000000337 00000 n 
+0000007515 00000 n 
+0000007566 00000 n 
+0000007673 00000 n 
+0000007785 00000 n 
+0000007900 00000 n 
+0000008090 00000 n 
+0000010173 00000 n 
 trailer
 <<
-/ID 
-[<f63c0a6f392b7c022882132541175479><f63c0a6f392b7c022882132541175479>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 8 0 R
-/Root 7 0 R
 /Size 12
+/Root 1 0 R
+/Info 11 0 R
+/ID [ <f63c0a6f392b7c022882132541175479> <f63c0a6f392b7c022882132541175479> ]
 >>
 startxref
-6333
+10503
 %%EOF
