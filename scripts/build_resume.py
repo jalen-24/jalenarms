@@ -53,7 +53,7 @@ ROLES = [
     {
         "company": "Carvana",
         "dates": "December 2025 \u2013 Present",
-        "title": "Engineer II (promoted from Software Engineer, 2026)",
+        "title": "Engineer II (promoted from Engineer I, 2026)",
         "context": "ADESA Clear, Carvana's digital wholesale auction for first-party inventory and sellers "
                    "including BMW, Tesla, and Chase.",
         "bullets": [
