@@ -62,7 +62,6 @@ export const roles: Role[] = [
     company: "Carvana",
     role: "Engineer II",
     dates: "2025 — Current",
-    note: "Promoted 2026",
     current: true,
     summary:
       "ADESA Clear, Carvana's digital wholesale auction — serving both first-party Carvana wholesale inventory and third-party sellers including BMW, Tesla, Chase, and Credit Union Leasing of America.",
